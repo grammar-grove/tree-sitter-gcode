@@ -454,6 +454,11 @@
     "fields": {}
   },
   {
+    "type": "integer",
+    "named": true,
+    "fields": {}
+  },
+  {
     "type": "label",
     "named": true,
     "fields": {
@@ -575,6 +580,11 @@
   {
     "type": "number",
     "named": false,
+    "fields": {}
+  },
+  {
+    "type": "number",
+    "named": true,
     "fields": {}
   },
   {
@@ -1279,10 +1289,6 @@
     "extra": true
   },
   {
-    "type": "integer",
-    "named": false
-  },
-  {
     "type": "le",
     "named": false
   },
@@ -1308,10 +1314,6 @@
   },
   {
     "type": "ne",
-    "named": false
-  },
-  {
-    "type": "number",
     "named": false
   },
   {

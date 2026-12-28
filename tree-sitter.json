@@ -65,7 +65,7 @@
     }
   ],
   "metadata": {
-    "version": "0.1.2",
+    "version": "0.1.0",
     "license": "MIT",
     "description": "G-code grammar for tree-sitter",
     "authors": [
@@ -76,16 +76,7 @@
       }
     ],
     "links": {
-      "repository": "https://github.com/ChocolateNao/tree-sitter-gcode.git"
+      "repository": "https://github.com/grammar-grove/tree-sitter-gcode"
     }
-  },
-  "bindings": {
-    "c": true,
-    "go": true,
-    "node": true,
-    "python": true,
-    "rust": true,
-    "swift": true,
-    "zig": false
   }
 }
